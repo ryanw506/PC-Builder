@@ -1,0 +1,80 @@
+0-0: AMD Ryzen 5 5500 Processor https://www.startech.com.bd/image/cache/catalog/processor/amd/amd-ryzen-5-5500/amd-ryzen-5-5500-01-228x228.jpg
+0-1: Intel 12th Gen Core i5-12400F Alder Lake Processor https://www.startech.com.bd/image/cache/catalog/processor/intel/i5-12400/i5-12400-001-228x228.jpg
+0-3: AMD Ryzen 7 5700X Processor https://www.startech.com.bd/image/cache/catalog/processor/amd/amd-ryzen-7-5700x/amd-ryzen-7-5700x-01-228x228.jpg
+0-5: AMD Ryzen 5 7600 Gaming Processor https://www.startech.com.bd/image/cache/catalog/processor/amd/ryzen-5-7600/ryzen-5-7600-01-228x228.webp
+0-6: AMD Ryzen 7 7700 Gaming Processor https://www.startech.com.bd/image/cache/catalog/processor/amd/ryzen-7-7700/ryzen-7-7700-01-228x228.webp
+0-8: AMD Ryzen 7 7800X3D Processor https://www.startech.com.bd/image/cache/catalog/processor/amd/ryzen-7-7800x3d/ryzen-7-7800x3d-01-228x228.webp
+0-10: AMD Ryzen 5 5600X Processor https://www.startech.com.bd/image/cache/catalog/processor/amd/5600x/5600x-001-228x228.jpg
+0-11: AMD Ryzen 5 7600X Processor https://www.startech.com.bd/image/cache/catalog/processor/amd/ryzen-5-7600x/ryzen-5-7600x-01-228x228.webp
+0-12: AMD Ryzen 7 7700X Processor https://www.startech.com.bd/image/cache/catalog/processor/amd/ryzen-7-7700x/ryzen-7-7700x-01-228x228.webp
+0-13: Intel Core i5 14400F 14th Gen Raptor Lake Processor https://www.startech.com.bd/image/cache/catalog/processor/intel/i5-14400/i5-14400-01-228x228.webp
+0-14: AMD Ryzen 7 9800X3D Gaming Processor https://www.startech.com.bd/image/cache/catalog/processor/amd/ryzen-7-9800x3d/ryzen-7-9800x3d-228x228.webp
+1-0: ASUS Dual Radeon RX 6600 8GB GDDR6 Graphics Card https://www.startech.com.bd/image/cache/catalog/graphics-card/asus/dual-radeon-rx-6600/dual-radeon-rx-6600-01-228x228.jpg
+1-1: PowerColor Fighter AMD Radeon RX 7600 8GB GDDR6 Graphics Card https://www.startech.com.bd/image/cache/catalog/graphics-card/powercolor/fighter-amd-radeon-rx-7600-8gb/fighter-amd-radeon-rx-7600-8gb-01-228x228.webp
+1-2: OCPC GeForce RTX 3060 12GB GDDR6 Graphics Card https://www.startech.com.bd/image/cache/catalog/graphics-card/ocpc/rtx-3060-12gb/rtx-3060-12gb-01-228x228.webp
+1-4: ASUS Dual GeForce RTX 4060 Ti EVO OC Edition 8GB GDDR6 Graphics Card https://www.startech.com.bd/image/cache/catalog/graphics-card/asus/dual-geforce-rtx-4060-ti-evo-oc-edition/dual-geforce-rtx-4060-ti-evo-oc-edition-01-228x228.webp
+1-5: PowerColor AMD Radeon RX 7700 XT 12GB GDDR6 Graphics Card https://www.startech.com.bd/image/cache/catalog/graphics-card/powercolor/amd-radeon-rx-7700-xt-12gb-gddr6/amd-radeon-rx-7700-xt-12gb-gddr6-01-228x228.webp
+1-6: PowerColor AMD Radeon RX 7800 XT 16GB GDDR6 Graphics Card https://www.startech.com.bd/image/cache/catalog/graphics-card/powercolor/amd-radeon-rx-7800-xt-16gb-gddr6/amd-radeon-rx-7800-xt-16gb-gddr6-01-228x228.webp
+1-8: ASUS TUF Gaming GeForce RTX 4070 Ti SUPER BTF White OC Edition 16GB GDDR6X Graphics Card https://www.startech.com.bd/image/cache/catalog/graphics-card/asus/tuf-gaming-geforce-rtx-4070-ti-super-btf-white-oc-edition/tuf-gaming-geforce-rtx-4070-ti-super-btf-white-oc-edition-01-228x228.webp
+1-10: Manli Nebula GeForce RTX 5060 8GB GDDR7 Graphics Card https://www.startech.com.bd/image/cache/catalog/graphics-card/manli/nebula-geforce-rtx-5060/nebula-geforce-rtx-5060-01-228x228.webp
+1-11: INNO3D GeForce RTX 5060 Ti 16GB X3 OC GDDR7 Graphics Card https://www.startech.com.bd/image/cache/catalog/graphics-card/inno3d/rtx-5060-ti-16gb-x3-oc/rtx-5060-ti-16gb-x3-oc-01-228x228.webp
+1-12: Manli Nebula GeForce RTX 5070 12GB GDDR7 Graphics Card https://www.startech.com.bd/image/cache/catalog/graphics-card/manli/nebula-geforce-rtx-5070/nebula-geforce-rtx-5070-6-228x228.webp
+1-13: INNO3D GEFORCE RTX 5070 TI ICHILL X3 16GB GDDR7 Graphics Card https://www.startech.com.bd/image/cache/catalog/graphics-card/inno3d/rtx-5070-ti-ichill-x3/rtx-5070-ti-ichill-x3-01-228x228.webp
+1-14: PNY GeForce RTX 5080 OC 16GB Triple Fan GDDR7 Graphics Card https://www.startech.com.bd/image/cache/catalog/graphics-card/pny/geforce-rtx-5080-oc-16gb-triple-fan/geforce-rtx-5080-oc-16gb-triple-fan-01-228x228.webp
+2-0: MSI B550M Pro-VDH AMD AM4 DDR4 Micro-ATX Motherboard https://www.startech.com.bd/image/cache/catalog/motherboard/msi/b550m-pro-vdh/b550m-pro-vdh-01-228x228.webp
+2-3: GIGABYTE B760M DS3H DDR4 mATX Motherboard https://www.startech.com.bd/image/cache/catalog/motherboard/gigabyte/b760m-ds3h-ddr4/b760m-ds3h-ddr4-01-228x228.webp
+2-4: MSI PRO B760-P WIFI DDR4 ATX Motherboard https://www.startech.com.bd/image/cache/catalog/motherboard/msi/pro-b760-p-wifi-ddr4/pro-b760-p-wifi-ddr4-01-228x228.webp
+2-5: ASUS PRIME B760-PLUS ATX Motherboard https://www.startech.com.bd/image/cache/catalog/motherboard/asus/prime-b760-plus/prime-b760-plus-01-228x228.png
+2-6: MSI MAG B760 TOMAHAWK WIFI DDR5 ATX Motherboard https://www.startech.com.bd/image/cache/catalog/motherboard/msi/mag-b760-tomahawk-wifi/mag-b760-tomahawk-wifi-01-228x228.webp
+2-8: GIGABYTE B650 EAGLE AX DDR5 AM5 Motherboard https://www.startech.com.bd/image/cache/catalog/motherboard/gigabyte/b650-eagle-ax/b650-eagle-ax-01-228x228.webp
+2-9: MSI MAG B650 TOMAHAWK WIFI DDR5 AMD AM5 ATX Motherboard https://www.startech.com.bd/image/cache/catalog/motherboard/msi/mag-b650-tomahawk-wifi/mag-b650-tomahawk-wifi-01-228x228.webp
+2-12: MSI PRO B650M-A WIFI DDR5 AMD AM5 mATX Motherboard https://www.startech.com.bd/image/cache/catalog/motherboard/msi/pro-b650m-a-wifi/pro-b650m-a-wifi-01-228x228.webp
+2-13: Asus TUF GAMING B650-PLUS WIFI DDR5 AM5 ATX Motherboard https://www.startech.com.bd/image/cache/catalog/motherboard/asus/tuf-gaming-b650-plus-wifi/tuf-gaming-b650-plus-wifi-01-228x228.webp
+2-14: MSI PRO B760M-A WIFI DDR4 mATX Motherboard https://www.startech.com.bd/image/cache/catalog/motherboard/msi/pro-b760m-a-wifi-ddr4/pro-b760m-a-wifi-ddr4-01-228x228.webp
+3-0: Corsair Vengeance LPX 16GB DDR4 DRAM 3200MHz RAM https://www.startech.com.bd/image/cache/catalog/ram/cosair/vengeance-16gb-ddr4/16gb-ddr4-228x228.jpg
+3-1: Kingston FURY Beast RGB 16GB 3200MHz DDR4 Desktop RAM https://www.startech.com.bd/image/cache/catalog/ram/kingston/fury-beast-rgb/fury-beast-rgb-03-228x228.jpg
+3-2: Corsair Vengeance LPX 16GB DDR4 DRAM 3200MHz RAM https://www.startech.com.bd/image/cache/catalog/ram/cosair/vengeance-16gb-ddr4/16gb-ddr4-228x228.jpg
+3-3: G.Skill Ripjaws V 32GB DDR4 3200MHz Desktop RAM (Black) https://www.startech.com.bd/image/cache/catalog/ram/gskill/ripjaws-v-16gb/ripjaws-v-16gb-228x228.jpg
+3-4: Kingston FURY Beast 8GB 3200MHz DDR4 Desktop RAM https://www.startech.com.bd/image/cache/catalog/ram/kingston/fury-beast/fury-beast-01-228x228.jpg
+3-6: Kingston FURY Beast 16GB DDR5 5600Mhz CL36 Desktop RAM https://www.startech.com.bd/image/cache/catalog/ram/kingston/fury-beast/fury-beast-ddr5-228x228.webp
+3-7: Corsair VENGEANCE 32GB DDR5 6000MHz CL40 Desktop RAM https://www.startech.com.bd/image/cache/catalog/ram/corsair/vengeance-ddr5/vengeance-ddr5-grey-03-228x228.webp
+3-8: G-Skill Flare X5 16GB DDR5 5600MHz Desktop RAM https://www.startech.com.bd/image/cache/catalog/ram/gskill/flare-x5/flare-x5-16gb-01-228x228.webp
+3-9: Corsair VENGEANCE 8GB DDR5 6000MHz CL36 Desktop RAM https://www.startech.com.bd/image/cache/catalog/ram/cosair/vengeance/vengeance-03-228x228.webp
+3-10: G.Skill Trident Z 16GB DDR4 3200MHz RGB Desktop RAM https://www.startech.com.bd/image/cache/catalog/ram/gskill/trident-z-rgb/trident-z-rgb-01-228x228.jpg
+3-11: Corsair VENGEANCE RGB PRO SL 16GB DDR4 3200MHz RAM https://www.startech.com.bd/image/cache/catalog/ram/corsair/vengeance-rgb-pro-sl/vengeance-rgb-pro-sl-16gb-228x228.webp
+3-13: G.Skill Trident Z5 RGB 32GB DDR5 6000MHz Desktop RAM https://www.startech.com.bd/image/cache/catalog/ram/gskill/trident-z5-rgb/trident-z5-rgb-32gb-01-228x228.webp
+3-14: Kingston FURY Beast RGB 16GB 6000Mhz DDR5 CL36 Desktop RAM https://www.startech.com.bd/image/cache/catalog/ram/kingston/fury-beast-rgb/fury-beast-rgb-04-228x228.webp
+4-0: Kingston NV2 1TB M.2 PCIe Gen 4.0 NVMe SSD https://www.startech.com.bd/image/cache/catalog/ssd/kingston/nv2/nv2-02-228x228.webp
+4-3: Western Digital Black SN770 1TB M.2 2280 PCIe Gen4 NVMe SSD https://www.startech.com.bd/image/cache/catalog/ssd/western-digital/wd-black-sn770/wd-black-sn770-01-228x228.webp
+4-5: Kingston NV3 2TB M.2 PCIe Gen 4.0 NVMe SSD https://www.startech.com.bd/image/cache/catalog/ssd/kingston/nv3/kingston-nv3-1tb-02-228x228.webp
+4-6: Western Digital Black SN850X 2TB PCIe Gen4 NVMe M.2 SSD https://www.startech.com.bd/image/cache/catalog/ssd/western-digital/sn850x-2tb/sn850x-2tb-01-228x228.webp
+4-14: Kingston KC3000 1TB PCIe 4.0 NVMe M.2 SSD With DRAM Cache https://www.startech.com.bd/image/cache/catalog/ssd/kingston/kc3000/kc3000-02-228x228.jpg
+5-0: MSI MAG A550BN 550W 80 Plus Bronze Power Supply https://www.startech.com.bd/image/cache/catalog/power-supply/msi/mag-a550bn/msi-mag-a550bn-80-plus-bronze-power-supply-02-228x228.jpg
+5-1: Corsair CX Series CX550 550W 80 PLUS Bronze ATX Power Supply https://www.startech.com.bd/image/cache/catalog/power-supply/corsair/cx-series-cx550/cx-series-cx550-01-228x228.webp
+5-2: MSI MAG A650BN 650W 80 Plus Bronze Power Supply https://www.startech.com.bd/image/cache/catalog/power-supply/msi/mag-a650bn/mag-a650bn-01-228x228.jpg
+5-3: Corsair CX Series CX650 650W 80 PLUS Bronze ATX Power Supply https://www.startech.com.bd/image/cache/catalog/power-supply/corsair/cx-series-cx650/cx650-01-228x228.webp
+5-4: Cooler Master MWE Gold 750 V2 Full Modular 750W 80 Plus Gold Power Supply https://www.startech.com.bd/image/cache/catalog/power-supply/cooler-master/mwe-gold-750/mwe-gold-750-010-228x228.jpg
+5-5: Corsair RMe Series RM750e ATX 3.0 certified Fully Modular Low-Noise ATX Power Supply https://www.startech.com.bd/image/cache/catalog/power-supply/corsair/rm750e/rm750e-01-228x228.webp
+5-6: MSI MAG A850GL PCIE5 850W 80 Plus Gold Full Modular Power Supply https://www.startech.com.bd/image/cache/catalog/power-supply/msi/mag-a850gl/mag-a850gl-pcie5-850w-01-228x228.webp
+5-7: Corsair RM850x 850Watt 80 Plus Gold Certified Power Supply White https://www.startech.com.bd/image/cache/catalog/power-supply/corsair/rm850xwhite/corsair-rm-850-x-850-watt-80-plus-gold-certified-power-supply-white-228x228.jpg
+5-9: Corsair RM1000x 1000 Watts 80 Plus Gold Fully Modular Power Supply https://www.startech.com.bd/image/cache/catalog/power-supply/corsair/rm1000x-1000-watts/rm1000x-1000-watts-228x228.jpg
+5-10: Corsair CX750 750W 80 PLUS Bronze ATX Power Supply https://www.startech.com.bd/image/cache/catalog/power-supply/corsair/cx750/cx750-01-228x228.webp
+5-11: MSI MAG A750GL PCIE5 750W 80 Plus Gold Full Modular Power Supply https://www.startech.com.bd/image/cache/catalog/power-supply/msi/mag-a750gl-pcie5/mag-a750gl-pcie5-01-228x228.webp
+5-12: Corsair RM850e 850W 80 Plus Gold Fully Modular Power Supply https://www.startech.com.bd/image/cache/catalog/power-supply/corsair/rm850e/rm850e-01-228x228.webp
+5-14: Corsair RM750x SHIFT 80 PLUS Gold Fully Modular ATX Power Supply https://www.startech.com.bd/image/cache/catalog/power-supply/corsair/rm750x-shift/rm750x-shift-03-228x228.webp
+6-2: DeepCool CC560 ARGB V2 Mid Tower ATX Gaming Casing https://www.startech.com.bd/image/cache/catalog/casing/deepcool/cc560-argb-v2/cc560-argb-v2-06-228x228.webp
+6-3: Corsair 4000D Tempered Glass Mid-Tower ATX Casing White https://www.startech.com.bd/image/cache/catalog/casing/corsair/4000d-tempered-glass/4000d-tempered-glass-01-228x228.webp
+6-4: NZXT H5 Flow Compact Mid-tower Airflow Casing https://www.startech.com.bd/image/cache/catalog/casing/nzxt/h5-flow/h5-flow-01-228x228.webp
+6-7: NZXT H7 Flow ATX Mid-Tower Airflow Casing White https://www.startech.com.bd/image/cache/catalog/casing/nzxt/h7-flow-white/h7-flow-white-01-228x228.webp
+6-9: NZXT H9 Flow Dual-Chamber Mid-Tower Airflow Casing White https://www.startech.com.bd/image/cache/catalog/casing/nzxt/h9-flow-white/h9-flow-white-01-228x228.webp
+6-10: Corsair iCUE 4000D RGB AIRFLOW Mid-Tower ATX Casing https://www.startech.com.bd/image/cache/catalog/casing/corsair/icue-4000d-rgb-airflow/icue-4000d-rgb-airflow-01-228x228.webp
+6-12: NZXT H9 Flow Dual-Chamber Mid-Tower Airflow Casing https://www.startech.com.bd/image/cache/catalog/casing/nzxt/h9-flow/h9-flow-01-228x228.webp
+6-13: DeepCool CC560 WH Limited Mid-Tower Case https://www.startech.com.bd/image/cache/catalog/casing/deepcool/cc560-wh-limited/cc560-wh-limited-01-228x228.webp
+7-0: DeepCool AG400 PLUS CPU Cooler https://www.startech.com.bd/image/cache/catalog/cpu-cooler/deepcool/ag400-plus/ag400-plus-01-228x228.webp
+7-1: DeepCool AK400 ZERO DARK CPU Cooler https://www.startech.com.bd/image/cache/catalog/cpu-cooler/deepcool/ak400-zero-dark/ak400-zero-dark-01-228x228.webp
+7-6: DeepCool AK620 DIGITAL CPU Cooler https://www.startech.com.bd/image/cache/catalog/cpu-cooler/deepcool/ak620-digital/ak620-digital-01-228x228.webp
+7-10: DeepCool AK500 G2 Air CPU Cooler https://www.startech.com.bd/image/cache/catalog/cpu-cooler/deepcool/ak500-g2/ak500-g2-01-228x228.webp
+7-11: DeepCool AG620 BK ARGB CPU Cooler https://www.startech.com.bd/image/cache/catalog/cpu-cooler/deepcool/ag620-bk-argb/ag620-bk-argb-01-228x228.webp
+7-13: Deepcool AK400 DIGITAL WH CPU Cooler https://www.startech.com.bd/image/cache/catalog/cpu-cooler/deepcool/ak400-digital-wh/ak400-digital-wh-01-228x228.webp
+7-14: DeepCool AK620 DIGITAL CPU Cooler https://www.startech.com.bd/image/cache/catalog/cpu-cooler/deepcool/ak620-digital/ak620-digital-01-228x228.webp
+0-2: AMD Ryzen 5 5600 Processor https://www.startech.com.bd/image/cache/catalog/processor/amd/5600x/5600x-001-228x228.jpg
