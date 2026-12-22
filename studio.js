@@ -1,5 +1,5 @@
 const presets=[
- ['الدراسة','Student','blocks',[0,1,0,15,15,0,15,2]],
+ ['الدراسة','Student','blocks',[0,16,15,19,17,15,15,2]],
  ['اللاعب الاقتصادي','Budget gaming','gamepad-2',[2,10,0,2,2,0,11,2]],
  ['الألعاب التنافسية','Competitive gaming','gauge',[8,12,7,7,5,4,5,4]],
  ['صناعة المحتوى','Creator','monitor',[9,13,8,16,6,6,11,5]],
@@ -32,7 +32,7 @@ function collection(){
  return presets.map(([ar,en,i,ids])=>({name:tr(ar,en),ids,i})).concat(saved.map(s=>({...s,i:'pc-case'})))
 }
 function openBuild(i){
- build=decode(collection()[i].ids);guided=laptop=false;historyParts=[];game=0;editor()
+ quality=2;build=decode(collection()[i].ids);guided=laptop=false;historyParts=[];game=0;editor()
 }
 function library(){
  screenView=library
@@ -50,20 +50,8 @@ function library(){
 }
 const loadWatts=b=>b[0][5]+b[1][5]+65
 const meanFPS=(b,ids=games.map((_,i)=>i),r=0)=>ids.reduce((s,i)=>s+fps(b[0],b[1],r,i),0)/ids.length
-function ratings(b){
- const [c,g,,r]=b
- const perf=Math.min(100,Math.round(50*g[3]/224+35*c[4]/204+15*Math.min(1,r[3]/32)))
- const balance=Math.round(100*Math.min(1,c[4]/(.78*g[3]),1.65*g[3]/c[4]))
- const value=Math.min(100,Math.round(perf*6200/total(b)))
- return [Math.round(.55*perf+.25*balance+.2*value),perf,balance,value]
-}
-function stats(){
- const [s,p,b,v]=ratings(build),w=loadWatts(build),ps=build[5][2]
- return `<section class="metrics panel"><div class="meter" style="--rating:${s}%"><b>${s}<small>/ 100</small></b></div>
- <div><b>${tr('تقييم التجميعة','Build rating')}</b><small>${tr('الأداء','Performance')} ${p} · ${tr('التوازن','Balance')} ${b} · ${tr('القيمة','Value')} ${v}</small>
- <small>${tr('تقييم تعليمي بأوزان 55٪ و25٪ و20٪','Illustrative weights of 55%, 25% and 20%')}</small></div>
- <div><b>${tr('الطاقة تحت الضغط','Estimated load')} · ${w} W</b><div class="track"><div style="width:${100*w/ps}%"></div></div>
- <small>${tr('المزوّد المقترح','Suggested PSU')} ${parts[5].filter(x=>x[1]!=null&&sources[5][parts[5].indexOf(x)][1]===0&&x[2]>=power(...build)).sort((a,b)=>a[2]-b[2])[0][2]} W · ${tr('الهامش المتبقي','Headroom')} ${ps-w} W</small></div></section>`
+function coverage(b,ids=games.map((_,i)=>i),r=0,target=60){
+ return ids.filter(id=>fps(b[0],b[1],r,id)>=target).length
 }
 function comparison(a,b){
  function row(t,x,y,dir=1){
@@ -71,7 +59,7 @@ function comparison(a,b){
  }
  return `<table><thead><tr><th>${tr('المقارنة','Compare')}</th><th>A</th><th>B</th></tr></thead><tbody>
  ${row(tr('الإجمالي بالريال','Total SAR'),total(a),total(b),-1)}
- ${row(tr('التقييم','Rating'),ratings(a)[0],ratings(b)[0])}
+ ${row(tr('ألعاب تحقق 60 إطار','Games at 60 FPS'),coverage(a),coverage(b))}
  ${row(tr('الاستهلاك','Power')+' W',loadWatts(a),loadWatts(b),-1)}
  ${a.map((p,i)=>row(label(i),...([a,b].map(x=>'<bdi>'+x[i][0]+'</bdi><small>'+details(x[i],i)+'</small>')),0)).join('')}
  ${games.map(([n],i)=>row(n,fps(a[0],a[1],0,i),fps(b[0],b[1],0,i))).join('')}</tbody></table>`
@@ -92,12 +80,7 @@ function compareView(){
 }
 
 function photo(i,p){
- if(!p)return badge(symbols[i])
- const key=i+'-'+parts[i].indexOf(p)
- const similar=parts[i].findIndex((x,j)=>photos[i+'-'+j]&&x[0].split(' ')[0]===p[0].split(' ')[0])
- const id=photos[key]?key:i+'-'+(similar>=0?similar:[0,0,0,0,3,0,4,1][i])
- const hint=tr('صورة توضيحية','Illustrative photo')+' · '+safe(photos[id])
- return `<img class="thumb" src="assets/parts/${id}.jpg" alt="${hint}" title="${hint}">`
+ return p?partArt(i):badge(symbols[i])
 }
 function toolsBar(){
  return '<div class="toolbar">'+button(tr('حفظ','Save'),'saveBuild()','badge-check')+button(tr('مقارنة','Compare'),'compare(true)','layers')+button(tr('محاكي الترقية','Upgrade simulator'),'upgrade()','wrench')+button(tr('ملخّص PDF','PDF summary'),'report()','download')+'</div>'
@@ -107,9 +90,9 @@ function upgrades(){
  const r=guided&&answers[3]<3?answers[3]:0
  const base=meanFPS(build,ids,r),list=[]
  for(const g of parts[1]){
- if(g[3]<=build[1][3]||sources[1][parts[1].indexOf(g)][1]!==0)continue
+ if(g[3]<=build[1][3]||g[3]*.7>build[0][4]&&r===0||sources[1][parts[1].indexOf(g)][1]!==0)continue
  const b=build.slice();b[1]=g
- if(power(b[0],g)>b[5][2])b[5]=parts[5].filter(p=>p[1]!=null&&sources[5][parts[5].indexOf(p)][1]===0&&p[2]>=power(b[0],g)).sort((a,b)=>a[2]-b[2])[0]
+ if(power(b[0],g)>b[5][2])b[5]=psuFor(b[0],g)
  const gain=Math.round((meanFPS(b,ids,r)/base-1)*100)
  if(gain>0&&valid(b))list.push({b,gain,cost:total(b)-total(build),r})
  }
@@ -132,7 +115,7 @@ function simulate(id){
  const b=simulation=build.slice(),k=upgradeType
  b[k]=parts[k][id]
  modal.querySelector('#replacement').value=id
- if([0,1].includes(k)&&power(b[0],b[1])>b[5][2])b[5]=parts[5].filter(x=>x[1]!=null&&sources[5][parts[5].indexOf(x)][1]===0&&x[2]>=power(b[0],b[1])).sort((x,y)=>x[1]-y[1])[0]
+ if([0,1].includes(k)&&power(b[0],b[1])>b[5][2])b[5]=psuFor(...b)??b[5]
  const {errors,notes}=checks(b),cost=total(b)-total(build)
  const r=guided&&answers[3]<3?answers[3]:0
  const ids=guided&&answers[2]?.length?answers[2]:games.map((_,i)=>i)
@@ -141,7 +124,7 @@ function simulate(id){
  ${k!==5&&b[5]!==build[5]?'<p>'+tr('يشمل تغيير المزوّد إلى ','Includes PSU upgrade to ')+b[5][0]+'</p>':''}
  ${[...errors,...notes].map(s=>'<div class="alert warn">'+s+'</div>').join('')}
  ${errors.length?'':`<h3>${tr('متوسط أداء الألعاب','Average game performance')} · <bdi>${gain>0?'+':''}${gain}%</bdi></h3><small>${resolutions[r]} High · FPS</small><table><tr><th>${tr('اللعبة','Game')}</th><th>${tr('قبل','Before')}</th><th>${tr('بعد','After')}</th></tr>${ids.map(i=>'<tr><td>'+games[i][0]+'</td><td>'+fps(build[0],build[1],r,i)+'</td><td>'+fps(b[0],b[1],r,i)+'</td></tr>').join('')}</table>
- <small>${tr('النموذج يقدّر الإطارات من المعالج والكرت فقط.','FPS estimates use CPU and GPU only.')}</small>
+ <small>${tr('التقدير يعتمد على المعالج والكرت وذاكرة الفيديو.','Estimates use CPU, GPU and VRAM.')}</small>
  ${b[k]!==build[k]?action(tr('تطبيق الترقية','Apply upgrade'),'applyUpgrade()','check'):''}`}`
 }
 function applyUpgrade(){
@@ -161,21 +144,31 @@ function about(){
 let analysisTimer
 function analyze(){
  const stages=tr(['تحليل اختياراتك','مقارنة الخيارات ضمن الميزانية',laptop?'مراجعة المواصفات':'فحص توافق القطع','تقدير الأداء'],['Reviewing preferences','Comparing prices',laptop?'Checking specifications':'Checking compatibility','Estimating performance'])
+ if(!moving()){finishAnalysis();return}
  let n=0
  function tick(){
- clearTimeout(analysisTimer);if(screenView!==tick)return
- show(`<section class="panel quiz analysis">${badge('sparkles')}<h2>${stages[n]}</h2><progress max="4" value="${n+1}"></progress>${button(tr('تخطي','Skip'),'finishAnalysis()','arrow-left')}</section>`)
- n++
- analysisTimer=setTimeout(n<4?tick:()=>{if(screenView===tick)finishAnalysis()},500)
+  clearTimeout(analysisTimer)
+  if(screenView!==tick)return
+  if(n===stages.length){finishAnalysis();return}
+  const heading=app.querySelector('.analysis h2')
+  heading.textContent=stages[n++]
+  heading.animate([{opacity:.45,translate:'0 5px'},{opacity:1,translate:'0 0'}],{duration:175})
+  analysisTimer=setTimeout(tick,500)
  }
- screenView=tick;tick()
+ screenView=tick
+ const logo=document.querySelector('.logo svg').outerHTML
+ show(`<section class="quiz analysis"><div class="assembling" aria-hidden="true">${logo}</div><h2 aria-live="polite"></h2><div class="analysisLine"><i></i></div>${button(tr('تخطي','Skip'),'finishAnalysis()','arrow-left')}</section>`)
+ tick()
 }
 function finishAnalysis(){
  clearTimeout(analysisTimer)
  if(laptop)rankLaptops()
- else{build=recommend();editor()}
+ else{
+  const suggestion=recommend()
+  if(!suggestion){quiz();popup(tr('ما لقينا تجميعة مناسبة','No compatible match'),tr('جرّب تعديل ميزانيتك أو اختياراتك.','Try another budget or set of preferences.'));return}
+  build=suggestion;editor()
+ }
 }
 function qualityButtons(){
  return '<div class="toolbar quality" dir="ltr">'+['Low','Medium','High','Ultra'].map((t,i)=>'<button class="btn plain '+(quality===i?'selected':'')+'" onclick="quality='+i+';bench()">'+t+'</button>').join('')+'</div>'
 }
-

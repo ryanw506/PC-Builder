@@ -87,16 +87,29 @@ const parts=[
  ]
 ]
 // معاملات تقريبية للدقات الثلاث وسقف الإطارات عند محدودية المعالج
+const appIcons=['premierepro','blender','vscode','chrome']
 const games=[
  ['Cyberpunk 2077',1091500,[.96,.61,.29],145],
- ['Elden Ring',1245620,[1.25,.83,.45],95],
+ ['Elden Ring',1245620,[1.25,.83,.45],95,60],
  ['Counter-Strike 2',730,[3.1,2.35,1.22],220],
  ['Forza Horizon 5',1551360,[1.45,1.13,.68],190],
  ['Red Dead Redemption 2',1174180,[1.12,.84,.45],155],
- ['Black Myth: Wukong',2358720,[.62,.43,.21],110]
+ ['Black Myth: Wukong',2358720,[.62,.43,.21],110],
+ ['Dota 2',570,[2.8,2.2,1.32],190],
+ ['Apex Legends',1172470,[1.95,1.45,.78],215,300],
+ ['PUBG: Battlegrounds',578080,[1.48,1.1,.57],172],
+ ['Rocket League',252950,[3.9,2.95,1.65],320],
+ ['Hogwarts Legacy',990080,[.92,.68,.34],122],
+ ['Sekiro: Shadows Die Twice',814380,[1.55,1.12,.61],115,60],
+ ['The Last of Us Part I',1888930,[.81,.59,.32],117],
+ ['God of War',1593500,[1.13,.85,.48],147],
+ ['Spider-Man Remastered',1817070,[1.28,.94,.53],137],
+ ['GTA V Legacy',271590,[1.79,1.39,.85],158,188],
+ ['Overwatch 2',2357570,[2.28,1.74,.94],245],
+ ['Fortnite','fortnite',[1.46,1.01,.52],185]
 ]
 const resolutions=['1080p','1440p (2K)','2160p (4K)']
-const budgets=[5000,6000,7500,9000,11000,13500,16000,19000]
+const budgets=[3500,4000,4500,5000,6000,7500,9000,11000,13500,16000,19000]
 
 // خيارات إضافية بنفس ترتيب حقول كل فئة
 parts[0].push(['Ryzen 5 5600X',755,'AM4',6,102,88],['Ryzen 5 7600X',720,'AM5',6,140,142],['Ryzen 7 7700X',999,'AM5',8,148,142],['Core i5-14400F',719,'LGA1700',10,119,148],['Ryzen 7 9800X3D',1786,'AM5',8,204,162])
@@ -113,3 +126,5 @@ parts[4].push(['Kingston NV3',330,0.5])
 parts[6].push(['Corsair 3000D Airflow',299,'ATX',170,'أسود'])
 
 parts[3].push(['Corsair Vengeance RGB',4819,5,64,6000],['Corsair Vengeance',1450,5,16,5200])
+
+const gameCover=id=>id==="fortnite"?"assets/fortnite.svg":"assets/"+id+".jpg"

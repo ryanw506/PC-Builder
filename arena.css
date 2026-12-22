@@ -1,0 +1,153 @@
+/* A shared FPS scale keeps the desktop and laptop comparisons readable. */
+.arena{--arc-a:#6733df;--arc-b:#007460;--arc-aInk:#7951ed;--arc-bInk:#008c77;--arcPad:clamp(20px,2.25vw,34px);--arcWell:#f0eff6}
+.dark .arena{--arc-a:#c8afff;--arc-b:#68eed1;--arc-aInk:#ac88ff;--arc-bInk:#62dfc6;--arcWell:#211f31}
+.arena .heading{margin-bottom:21px}
+.arena .heading h2{font-weight:700}
+.arena .heading button{font-size:14px}
+.arena .arcDeck{position:relative;isolation:isolate;overflow:hidden;border-radius:23px;border:1px solid var(--line);background:var(--surface);box-shadow:0 12px 48px #10092d09}
+.arena .arcTop,.arena .arcMachine,.arena .arcAlternative,.arena .arcSelect,.arena .arcChartTools,.arena .arcTarget,.arena .arcQuality,.arena .arcShelfTitle,.arena .arcShelfNav,.arena .arcComparisonInfo,.arena .arcComparisonInfo>div{display:flex;align-items:center}
+.arcTop,.arcChartTools,.arcShelfTitle,.arcComparisonInfo{justify-content:space-between}
+.arcTop{padding:18px var(--arcPad);border-bottom:1px solid var(--line);gap:18px}
+.arcMachine{gap:14px;min-width:0}
+.arcMachine>div{min-width:0}
+.arcMachine bdi{overflow-wrap:anywhere;font-size:17px;font-weight:650;line-height:1.3}
+.arcMachine small bdi{font-size:14px;font-weight:450}
+.arcMarker{display:grid;place-items:center;width:43px;height:43px;flex:none;color:var(--arc-a);background:var(--light);border-radius:12px}
+.arcMarker svg{width:23px}
+.arcAlternative{min-width:0;gap:7px}
+.isComparing .arcAlternative{flex-basis:45%;justify-content:flex-end}
+.arcAlternative label{max-width:100%;min-width:0}
+.arcSelect{position:relative}
+.arcSelect select{-webkit-appearance:none;appearance:none;cursor:pointer;font-size:14px;font-weight:550;text-align:start;text-overflow:ellipsis;line-height:1.5;min-height:42px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:11px;transition:border-color .2s}
+.arcSelect select:hover{border-color:var(--purple)}
+.arcAlternative select{width:100%;max-width:235px;padding:10px 38px}
+.isComparing .arcAlternative select{max-width:390px;border-color:color-mix(in srgb,var(--arc-b) 45%,var(--line));color:var(--arc-b);direction:ltr;text-align:left}
+.arcAlternative option{color:var(--ink);background:var(--surface)}
+.arcAltIcon,.arcSelect>svg{position:absolute;width:17px;pointer-events:none;color:var(--purple);display:grid;place-items:center}
+.arcSelect>svg{inset-inline-end:12px}
+.arcAltIcon{inset-inline-start:12px}
+.arcAltIcon svg{width:18px}
+.isComparing .arcAlternative :is(.arcAltIcon,svg){color:var(--arc-b)}
+.arcClear{display:none;justify-content:center;flex:none;width:36px;height:36px;border-radius:12px}
+.arcClear:hover,.arcShelfNav button:not(:disabled):hover{background:var(--light)}
+.arcClear svg{width:18px}
+.isComparing .arcClear{display:flex}
+.arena .result{position:relative;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;gap:clamp(28px,4vw,68px);padding:var(--arcPad)}
+.arcPoster{position:relative}
+.arena .arcPoster img{width:100%;height:auto;aspect-ratio:460/215;display:block;border-radius:15px;object-fit:cover}
+.arcPoster img:first-child{position:absolute;inset:0;z-index:-1;opacity:.13;filter:blur(30px)}
+.dark .arcPoster img:first-child{opacity:.26}
+.arcTitle{margin-top:20px;display:flex}
+.arena .arcTitle h3{font-family:Space,sans-serif;letter-spacing:-.045em;font-size:clamp(23px,2.1vw,34px);line-height:1.15;font-weight:700;margin:0}
+.arcAdvice{font-size:14px;color:var(--muted);line-height:1.85;margin-top:9px;min-height:3.7em}
+.arcAdvice bdi{color:var(--ink);font-weight:650}
+.arcAdvice button{display:inline;font-weight:600;color:var(--purple);text-decoration:underline;text-underline-offset:4px}
+.arcChartTools{gap:12px}
+.arcChartTools h4{margin:0;font-size:clamp(16px,1.33vw,20px);font-weight:600}
+.arcTarget{font-size:14px;color:var(--muted);gap:8px}
+.arcTarget .arcSelect{direction:ltr}
+.arcTarget select{background:transparent;font-weight:650;width:110px;padding:6px 28px 6px 13px;min-height:36px;font-variant-numeric:tabular-nums}
+.arcTarget .arcSelect>svg{inset-inline-end:8px}
+.arcReading{margin-top:16px}
+.arena .result .gameDetails .row{margin:0 0 6px;gap:10px;font-weight:650;font-size:17px;line-height:1.2}
+.arena .result .gameDetails .row bdi:last-child{font-size:25px;letter-spacing:-.045em;color:var(--arc-a);font-variant-numeric:tabular-nums}
+.arcReading .row bdi:last-child span{font-size:13px;letter-spacing:.02em}
+.arcBar{position:relative;height:12px;background:var(--arcWell);border-radius:4px;direction:ltr;display:grid;gap:3px}
+.arcBand{background:linear-gradient(90deg,#7445ee,var(--arc-aInk));transform-origin:left center;transform:scaleX(var(--end));border-radius:5px;animation:arcRise .57s var(--lag) cubic-bezier(.16,.78,.16,1) backwards}
+.arcAltBand{background:linear-gradient(90deg,#2eb29e,var(--arc-bInk))}
+.arcBar:before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:repeating-linear-gradient(to right,transparent 0 calc(5% - 1px),var(--surface) calc(5% - 1px) 5%);opacity:.33}
+.arcBar:after{content:"";position:absolute;z-index:2;top:-4px;bottom:-4px;left:var(--marker);translate:-50% 0;width:2px;background:var(--ink);border-radius:2px;box-shadow:0 0 0 1px color-mix(in srgb,var(--surface) 55%,transparent);transition:left .48s cubic-bezier(.16,.78,.16,1)}
+.arcRange{display:flex;align-items:center;justify-content:space-between;margin-top:7px;font-size:13px;gap:4px;color:var(--muted);font-variant-numeric:tabular-nums}
+.arcRange span bdi{margin-inline:3px;font-weight:500}
+.arcRange>bdi{font-size:15px;line-height:1.35;color:var(--arc-b);font-weight:700}
+.arena .arcComparisonInfo{margin-top:18px;font-size:14px;border-top:1px solid var(--line);padding-top:14px;gap:8px}
+.arena .arcComparisonInfo:empty{display:none}
+.arcComparisonInfo>div{gap:7px}
+.arcComparisonInfo i{width:8px;height:8px;background:var(--arc-b);border-radius:50%;flex:none}
+.arcComparisonInfo>bdi{font-weight:700;white-space:nowrap;color:var(--arc-b)}
+.isComparing .arcBar{height:19px}
+.isComparing .arcReading{margin-top:13px}
+.arcQuality{padding:17px var(--arcPad);gap:18px;border-top:1px solid var(--line);justify-content:space-between;font-size:15px;font-weight:600}
+.arena .quality{display:grid;position:relative;isolation:isolate;padding:4px;grid-template-columns:repeat(4,1fr);gap:0;background:var(--arcWell);border-radius:11px;width:50%;max-width:500px}
+.arena .quality:before{content:"";position:absolute;z-index:-1;top:4px;bottom:4px;left:4px;width:calc((100% - 8px)/4);border-radius:8px;background:var(--accent);box-shadow:0 3px 10px #7743ff33;transform:translateX(calc(var(--preset,2)*100%));transition:transform .34s cubic-bezier(.23,.8,.21,1)}
+.arena .quality button{justify-content:center;font-size:15px;font-weight:600;min-height:37px;border-radius:9px}
+.arena .quality button[aria-pressed=true]{color:#fff}
+.arcLibrary{margin-top:30px}
+.arcShelfTitle h3{display:flex;align-items:center;gap:10px;font-size:20px;margin:0}
+.arcShelfTitle small{font-size:16px;font-weight:500}
+.arcShelfNav{gap:8px}
+.arcShelfNav button{border:1px solid var(--line);border-radius:50%;width:38px;height:38px;justify-content:center}
+.arcShelfNav button svg{width:18px}
+.arena .games{display:flex;margin:12px -6px 0;padding:8px 6px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scroll-padding:6px;gap:16px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.arena .games button{display:block;flex:none;width:calc((100% - 80px)/6);border-radius:8px;scroll-snap-align:start}
+.arena .games button:hover{box-shadow:none}
+.arena .games button img{aspect-ratio:460/215;object-fit:cover;width:100%;height:auto;display:block;border-radius:10px;opacity:.78;transition:opacity .2s}
+.arena .games button:is(:hover,[aria-pressed=true]) img{opacity:1}
+.arena .games button[aria-pressed=true] img{border:2px solid var(--purple);padding:2px}
+.arena .games button[aria-pressed=true] bdi{color:var(--purple)}
+.arena .games bdi{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:left;padding-block:6px 2px;font-size:14px;font-weight:600}
+.arcNotes{margin-top:20px;color:var(--muted);font-size:14px}
+.arcNotes p{margin:6px 0}
+.arcNotes .method{margin:10px 0}
+@keyframes arcRise{from{transform:scaleX(var(--start))}}
+@media(max-width:1050px){
+ .arena .games button{width:calc((100% - 64px)/5)}
+ .arcMachine bdi{font-size:15px}
+ .arcChartTools h4{font-size:15px}
+ .arcTarget{font-size:13px;gap:5px}
+ .arcReading{margin-top:10px}
+ .arcAdvice{font-size:13px}
+ .arena .result .gameDetails .row bdi:last-child{font-size:21px}
+}
+@media(max-width:820px){
+ .arena .result{grid-template-columns:minmax(0,1fr);gap:18px}
+ .arcArt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);column-gap:18px}
+ .arcPoster{grid-row:1/3;align-self:center}
+ .arcTitle{margin:0;align-items:end}
+ .arena .arcTitle h3{font-size:21px}
+ .arcAdvice{min-height:0;margin-top:6px}
+ .arcMarker{display:none}
+ .arcMachine bdi{font-size:14px}
+ .arcMachine small bdi{font-size:13px}
+ .arena .games button{width:calc((100% - 48px)/4)}
+ .arena .quality{width:62%}
+}
+@media(max-width:600px){
+ .arena{--arcPad:16px;padding-top:20px}
+ .arena .heading{gap:12px;margin-bottom:16px}
+ .arena .heading h2{font-size:18px}
+ .arena .heading button{font-size:12px;gap:5px}
+ .arcTop{flex-direction:column;align-items:stretch;gap:11px;padding:14px var(--arcPad)}
+ .arcMarker{display:grid;width:36px;height:36px;border-radius:10px}
+ .arcMachine{gap:10px}
+ .arcSelect select{width:100%;max-width:none;min-height:37px;padding-block:6px;font-size:13px}
+ .arcAlternative label{flex:1}
+ .isComparing .arcAlternative{flex-basis:auto}
+ .arcArt{display:block}
+ .arcTitle{margin-top:15px}
+ .arena .arcTitle h3{font-size:23px}
+ .arcAdvice{font-size:14px}
+ .arcChartTools{gap:6px}
+ .arcChartTools h4{font-size:14px}
+ .arcTarget{font-size:12px}
+ .arcTarget select{font-size:13px;width:94px;min-height:33px;padding:5px 20px 5px 9px}
+ .arcTarget .arcSelect>svg{inset-inline-end:6px;width:14px}
+ .arena .result .gameDetails .row{font-size:16px;margin-bottom:5px}
+ .arcRange{margin-top:5px;font-size:12px}
+ .arcRange>bdi{font-size:13px}
+ .arcComparisonInfo>div{font-size:12px}
+ .arcQuality{flex-direction:column;align-items:start;gap:9px;font-size:14px;padding-block:14px}
+ .arena .quality{width:100%}
+ .arena .quality button{font-size:14px}
+ .arena .games{gap:12px}
+ .arena .games button{width:42%}
+ .arena .games bdi{font-size:13px}
+ .arcShelfTitle h3{font-size:17px}
+ .arcLibrary{margin-top:20px}
+}
+@media(max-width:370px){
+ .arena .heading{flex-wrap:wrap;gap:5px}
+ .arcTarget>span:first-child{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .arena .arcTitle h3{font-size:20px}
+}
+

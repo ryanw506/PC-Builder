@@ -12,7 +12,7 @@ const laptops=[
  name,price,sku:slug.split('-').pop(),url:'https://www.jarir.com/sa-en/'+slug+'.html',
  cpu,gpu,size,ram,ssd,cpuScore,gpuScore,vram
 }))
-const limits=[2500,3000,4000,5000,6000,7000,9000,11000]
+const limits=[3500,4000,5000,6000,7000,9000,11000]
 let laptop=false, ranked=[], selectedLaptop
 function devices(){
  screenView=devices
@@ -21,12 +21,12 @@ function devices(){
  <h2>${tr('وش نوع الجهاز اللي تبيه؟','Which device suits you?')}</h2>
  <p>${tr('اختر نوع الجهاز عشان نخصّص لك الأسئلة.','Pick a device to tailor your questions.')}</p>
  <div class="deviceGrid">${[false,true].map(m=>`<button onclick="start(${m})">
- <div class="deviceArt">${m?screenArt():'<img src="assets/pc.png" alt="">'}</div>
+ <div class="deviceArt">${m?screenArt():'<img class="devicePhoto" src="assets/hero.png" alt="">'}</div>
  <b>${m?tr('لابتوب','Laptop'):tr('بي سي','Desktop PC')} ${icon('arrow-left')}</b>
  <small>${m?tr('جهاز جاهز مع رابط الشراء من جرير','A ready-made laptop with a Jarir link'):tr('تجميعة تقدر تعدّل كل قطعة فيها','A build you can customize part by part')}</small></button>`).join('')}</div></section>`)
 }
 function screenArt(){
- return '<div class="notebook" aria-hidden="true"><div>'+icon('layers')+'</div></div>'
+ return '<img class="devicePhoto" src="assets/laptop.png" alt="">'
 }
 function laptopSteps(){
  const mixed=gaming()&&working()
@@ -81,6 +81,7 @@ function laptopResult(){
  if(low?.length)warnings.push(tr('أقل من هدف الإطارات في ','Below target FPS in ')+low.map(i=>games[i][0]).join(' · '))
  const specs=[['cpu',label(0),p.cpu],['gpu',label(1),p.gpu],['monitor',tr('الشاشة','Display'),p.size+'″'],['memory-stick',label(3),p.ram+' GB'],['hard-drive',label(4),p.ssd===1024?'1 TB SSD':'512 GB SSD']]
  show(`<section class="wrap page"><div class="row heading"><h2>${p===ranked[0]?tr('اللابتوب المقترح','Recommended laptop'):tr('خيار بديل','Alternative laptop')}</h2><button onclick="quiz()">${icon('arrow-right')}${tr('تعديل الإجابات','Edit answers')}</button></div>
+ ${laptopRatingPanel(p)}
  <div class="columns"><div class="panel machine"><div class="deviceArt">${screenArt()}</div><h2><bdi>${p.name}</bdi></h2><small>Jarir · SKU ${p.sku}</small>
  ${specs.map(([i,t,v])=>`<div class="row spec"><span>${icon(i)} ${t}</span><bdi>${v}</bdi></div>`).join('')}</div>
  <aside class="panel"><small>${tr('السعر المرجعي لدى جرير · 15/12/2026','Jarir reference price · 15/12/2026')}</small><h2>${money(p.price)}</h2>
@@ -91,11 +92,9 @@ function laptopResult(){
  <p>${q[1][1].filter((_,i)=>uses.includes(i)).join(' · ')} — ${q[6][1][priority]}</p>
  <p>${p.vram?tr('كرت منفصل للألعاب وتسريع المونتاج.','Dedicated graphics for games and video editing.'):tr('مناسب للدراسة والتصفح. الكرت المدمج محدود في الألعاب الثقيلة والتصميم ثلاثي الأبعاد.','Good for study and browsing. Integrated graphics limit demanding games and 3D work.')}</p>
  ${warnings.map(t=>'<div class="alert warn">'+t+'</div>').join('')}
- ${(titles||[]).map(i=>`<div class="row"><bdi>${games[i][0]}</bdi><bdi>${fps(c,g,0,i)} FPS</bdi></div>`).join('')}
- ${gaming()?'<small>1080p · High</small>':''}
  ${action(tr('عرض البنشمارك','View benchmarks'),'bench()','chart-no-axes-column')}
  ${button('PDF','report()','download')}${laptopNote()}</aside></div>
+ ${selectedBenchmarks(c,g)}
  ${ranked.length>1?`<h3>${tr('خيارات ضمن ميزانيتك','Within your budget')}</h3><div class="alternatives">${ranked.map((x,i)=>`<button class="product ${p===x?'selected':''}" onclick="selectedLaptop=ranked[${i}];laptopResult()"><bdi>${x.name}</bdi><b>${money(x.price)}</b></button>`).join('')}</div>`:''}
  </section>`)
 }
-

@@ -1,0 +1,39 @@
+body:has(#reportViewer[open]){overflow:hidden}
+#reportViewer{
+ --reportPaper:#141320;--reportLine:#323043;--reportInk:#faf9ff;
+ color:var(--reportInk);background:var(--reportPaper);font-family:Space,Alexandria,Arial,sans-serif;
+ padding:0;overflow:hidden;margin:auto;width:min(980px,96vw);height:94dvh;max-width:100%;max-height:100dvh;
+ border:1px solid var(--reportLine);border-radius:18px;box-shadow:0 26px 110px #02011196
+}
+#reportViewer[open]{display:grid;grid-template-rows:auto auto minmax(0,1fr)}
+#reportViewer::backdrop{background:#06060dbe;backdrop-filter:blur(12px)}
+#reportViewer .reportHeader{display:flex;align-items:center;padding:15px 20px;gap:16px}
+#reportViewer h2{margin:0;margin-inline-end:auto;font-size:19px;color:inherit}
+#reportViewer button,#reportViewer .reportSave{display:flex;align-items:center;justify-content:center;color:inherit;line-height:1;height:38px;min-width:35px;padding:0 8px;border-radius:9px;background:transparent}
+#reportViewer button:hover{background:#ffffff16}
+#reportViewer .reportZoom{display:flex;align-items:center;direction:ltr;background:#080810;border:1px solid var(--reportLine);border-radius:10px}
+#reportViewer .reportZoom button{font-family:Space,Arial,sans-serif;font-size:19px}
+#reportViewer .reportZoom .resetZoom{font-size:14px;min-width:54px;font-variant-numeric:tabular-nums}
+#reportViewer .reportSave{gap:8px;font-size:14px;font-weight:600;text-decoration:none;background:#7444ec;padding-inline:15px}
+#reportViewer .reportSave:hover{background:#8554ff}
+#reportViewer .reportSave svg{width:18px}
+#reportViewer .reportHint{color:#cec9e5;font-size:13px;padding:0 20px 13px;line-height:1.65;margin:0}
+#reportViewer .reportScroll{overflow:auto;overscroll-behavior:contain;padding:20px;background:#070710;border-top:1px solid var(--reportLine)}
+#reportViewer .reportStack{width:100%;max-width:782px;margin-inline:auto}
+#reportViewer .reportSheet{position:relative;width:100%;box-shadow:0 8px 22px #0006}
+#reportViewer .reportSheet+.reportSheet{margin-top:20px}
+#reportViewer canvas{display:block;height:auto;width:100%}
+#reportViewer .reportLink{display:block;position:absolute;color:#6732e2;border:1px solid transparent;transition:.17s}
+#reportViewer .reportLink:focus-visible,#reportViewer .reportLink:hover{background:#7651ff19;border-color:#9778ff;outline:none;box-shadow:inset 4px 0 #7b4cf1}
+@media(max-width:600px){
+ #reportViewer{height:100dvh;width:100vw;border:0;border-radius:0}
+ #reportViewer .reportHeader{padding:12px 10px;gap:6px;flex-wrap:wrap}
+ #reportViewer h2{font-size:14px}
+ #reportViewer .reportZoom button{min-width:26px;padding:0 5px}
+ #reportViewer .reportZoom .resetZoom{font-size:12px;min-width:45px}
+ #reportViewer .reportSave{font-size:12px;gap:5px;padding-inline:10px}
+ #reportViewer .reportHint{font-size:12px;padding:0 12px 10px}
+ #reportViewer .reportScroll{padding:10px}
+ #reportViewer .reportSheet+.reportSheet{margin-top:10px}
+ #reportViewer .reportLink{touch-action:manipulation}
+}

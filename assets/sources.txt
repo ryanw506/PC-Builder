@@ -78,3 +78,4 @@
 7-13: Deepcool AK400 DIGITAL WH CPU Cooler https://www.startech.com.bd/image/cache/catalog/cpu-cooler/deepcool/ak400-digital-wh/ak400-digital-wh-01-228x228.webp
 7-14: DeepCool AK620 DIGITAL CPU Cooler https://www.startech.com.bd/image/cache/catalog/cpu-cooler/deepcool/ak620-digital/ak620-digital-01-228x228.webp
 0-2: AMD Ryzen 5 5600 Processor https://www.startech.com.bd/image/cache/catalog/processor/amd/5600x/5600x-001-228x228.jpg
+App icons: Devicon v2.17.0 https://github.com/devicons/devicon (premierepro, blender, vscode, chrome)

@@ -5,19 +5,27 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PC Builder | ريان الوهيبي</title>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="surface.css">
+<link rel="stylesheet" href="motion.css">
+<link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="workbench.css">
+<link rel="stylesheet" href="ratings.css">
+<link rel="stylesheet" href="arena.css">
+<link rel="stylesheet" href="report.css">
 </head>
 <body>
 <header><div class="wrap bar">
 <button class="logo" onclick="home()"><svg width="43" height="46" viewBox="0 0 46 48" fill="none"><path fill="#875aff" d="M23 1 44 12.5 23 24 2 12.5Z"/><path fill="#5227cf" d="M2 16 21 26.5V47L2 36Z"/><path fill="#7442ff" d="M25 26.5 44 16v20L25 47Z"/><path stroke="white" stroke-width="3" d="m12 7 21 12v9"/></svg>PC Builder</button>
-<nav><button onclick="home()">الرئيسية</button><button onclick="manual()">التجميع اليدوي</button><button onclick="library()">التجميعات</button><button onclick="about()">عن المشروع</button></nav>
+<nav><button onclick="home()">الرئيسية</button><button onclick="manual()">التجميع اليدوي</button><button onclick="library()">التجميعات</button><button onclick="about()">عن المشروع</button><button onclick="goLab()">اختبار الأداء</button></nav>
 <div class="tools"><button id="lang" onclick="switchLang()"></button><button id="theme" onclick="switchTheme()"></button><div class="author"><span id="profile"></span><div><small>تقديم</small>ريان الوهيبي</div></div>
 </div></div></header>
 <main id="app"></main>
 <dialog id="modal"></dialog>
-<script src="icons.js"></script><script src="data.js"></script><script src="laptops.js"></script><script src="market.js"></script><script src="photos.js"></script><script src="app.js"></script><script src="studio.js"></script>
+<script src="icons.js"></script><script src="data.js"></script><script src="laptops.js"></script><script src="market.js"></script><script src="catalog.js"></script><script src="expansion.js"></script><script src="storage.js"></script><script src="benchmark.js"></script><script src="showroom.js"></script><script src="recommend.js"></script><script src="photos.js"></script><script src="app.js"></script><script src="studio.js"></script>
 <script src="summary.js"></script>
+<script src="motion.js"></script>
+<script src="workbench.js"></script>
+<script src="ratings.js"></script>
+<script src="arena.js"></script>
+<script>header();home()</script>
 </body></html>
-
-
-
-

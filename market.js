@@ -524,7 +524,7 @@ function priceFlag(i,p){
 }
 function priceSources(filter=-1){
  const all=filter>=0
- const desc=tr('المرجع الأساسي أمازون السعودية. لكل قطعة سعر عرض محدد وقت المراجعة، وقد يكون العرض الوحيد. السعر ما يتحدث تلقائيًا. نستخدم متجرًا بديلًا عند تعذّر التحقق من سعر أمازون. الأسعار مقربة لأقرب ريال ولا تشمل الشحن. آخر مراجعة 15 ديسمبر 2026.','Amazon.sa is the primary source. Prices are snapshots of specific listings, sometimes the only offer found. No live updates. A fallback retailer is shown when Amazon pricing could not be confirmed. Rounded SAR before shipping. Reviewed 15 Dec 2026.')
+ const desc=tr('المرجع الأساسي أمازون السعودية. لكل قطعة سعر عرض محدد وقت المراجعة، وقد يكون العرض الوحيد. السعر ما يتحدث تلقائيًا. نستخدم متجرًا بديلًا عند تعذّر التحقق من سعر أمازون. الأسعار مقربة لأقرب ريال ولا تشمل الشحن. مراجعة القطع الأساسية 15 ديسمبر والإضافات 16 ديسمبر 2026.','Amazon.sa is the primary source. Prices are snapshots of specific listings, sometimes the only offer found. No live updates. A fallback retailer is shown when Amazon pricing could not be confirmed. Rounded SAR before shipping. Base catalog reviewed 15 Dec, additions 16 Dec 2026.')
  const links=parts.map((row,i)=>row.map((p,j)=>{
  if(all?i!==filter:build[i]!==p)return ''
  const [url,status]=sources[i][j]

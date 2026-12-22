@@ -1,0 +1,135 @@
+/* Tower lighting, layered over the original product art */
+.stage{--lit:#ab7cff;--hue:0deg}
+.stage .lighting{display:flex;align-items:center;gap:5px;margin-top:26px;min-height:32px}
+.lighting>span{font-size:13px;font-weight:500;color:var(--muted);margin-inline-end:10px}
+.lighting button{width:30px;height:32px;display:grid;place-items:center;position:relative;border-radius:50%}
+.lighting button[hidden]{display:none}
+.swatch:before,.swatch:after{content:"";display:block;grid-area:1/1;border-radius:50%;transition:.24s}
+.swatch:before{width:16px;height:16px;background:var(--swatch);box-shadow:inset 0 1px 2px #ffffff75}
+.swatch:after{width:23px;height:23px;border:1px solid var(--swatch);transform:scale(.5);opacity:0}
+.swatch[aria-pressed=true]:after{transform:scale(1);opacity:1}
+.swatch:is(:hover,[aria-pressed=true]):before{box-shadow:0 0 16px color-mix(in srgb,var(--swatch) 56%,transparent)}
+#pauseEffects{margin-inline-start:10px;color:var(--muted)}
+#pauseEffects:before{content:"";position:absolute;inset-inline-start:-5px;width:1px;height:16px;background:var(--line)}
+#pauseEffects svg{width:14px;height:14px}
+#pauseEffects:hover{color:var(--ink)}
+.towerArt,.mechanics,.circuitLight,.glassLight{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.towerArt,.pin i,.pin svg,.rig:before{filter:hue-rotate(var(--hue));transition:filter .55s ease}
+.rig .towerArt picture{mix-blend-mode:normal}
+.dark .towerArt{mix-blend-mode:screen}
+.dark .rig:before{opacity:.44}
+.mechanics{display:none;isolation:isolate}
+.dark .mechanics{display:block}
+.axle{position:absolute;aspect-ratio:1;border-radius:50%;overflow:hidden;mask-image:radial-gradient(circle,transparent 21%,black 29%,black 57%,transparent 71%)}
+.axle>div{position:absolute;inset:0;background:repeating-conic-gradient(from 15deg,#080416ea 0deg,#2a1055d9 19deg,#bb7effac 35deg,#311762dc 41deg,#080416ea 51.42857deg);opacity:.78;animation:blade 2.1s linear var(--phase) infinite}
+.axle:nth-child(n+5)>div{animation-direction:reverse;opacity:.5}
+.axle:after{content:"";position:absolute;inset:0;background:linear-gradient(130deg,#09001488,transparent 40%,#ede3ff33 75%,#11042a80)}
+.circuitLight{stroke:#fff5ff;stroke-linecap:round;filter:drop-shadow(0 0 5px #b561ff)}
+.circuitLight path{stroke-width:3;stroke-dasharray:48 780;opacity:.95;animation:signal 3.8s linear infinite}
+.circuitLight path:nth-child(2){stroke-dasharray:80 748;animation-duration:5.8s;opacity:.55}
+.circuitLight .chipPulse{stroke-dasharray:22 185;animation-duration:4.5s}
+.glassLight{clip-path:polygon(22% 15%,67% 3%,67% 88%,22% 81%);background:radial-gradient(ellipse 29% 44% at var(--shineX,50%) var(--shineY,40%),#f7f3ff24,transparent);opacity:0;transition:opacity .3s}
+.rig:hover .glassLight{opacity:1}
+.pin span{transition:translate .35s ease-out,box-shadow .25s,border-color .25s;translate:var(--floatX,0) var(--floatY,0)}
+.pin1 span{translate:calc(-1 * var(--floatX,0px)) calc(-1 * var(--floatY,0px))}
+.pin:is(:focus-visible,:hover) span{border-color:var(--lit);box-shadow:0 0 20px color-mix(in srgb,var(--lit) 25%,transparent)}
+.pin i:after{content:"";position:absolute;inset:-5px;border:1px solid #e1caff;border-radius:50%;animation:sonar 3.2s ease-out infinite}
+.pin1 i:after{animation-delay:-1.6s}
+.rig:has(.pin0:hover) .chipPulse{stroke-width:6;stroke-dasharray:none}
+.rig:has(.pin1:hover) .circuitLight path:first-child{stroke-width:5;stroke-dasharray:150 264}
+.landing{animation:none}
+.lead>*{animation:arrive .64s cubic-bezier(.15,.8,.2,1) backwards}
+.lead h1{animation-delay:.06s}
+.lead p{animation-delay:.12s}
+.lead .heroActions{animation-delay:.17s}
+.lead .lighting{animation-delay:.22s}
+.towerArt{animation:ignition .9s ease-out backwards}
+.pin{animation:callout .5s .42s ease-out backwards}
+.pin1{animation-delay:.56s}
+.logo:hover svg{transform:translateY(-2px) rotate(-6deg)}
+.logo svg,.heroActions svg,.part .badge,.categories button svg{transition:transform .3s cubic-bezier(.22,.8,.2,1)}
+.heroActions .primary:hover svg{transform:rotate(-12deg) scale(1.13)}
+.heroActions .secondary:hover svg{transform:rotate(90deg)}
+.heroActions .primary{position:relative;overflow:hidden;isolation:isolate}
+.heroActions .primary:after{content:"";position:absolute;inset:-50% 0;pointer-events:none;background:linear-gradient(110deg,transparent 32%,#ffffff36,transparent 68%);transform:translateX(-120%);transition:transform .66s}
+.heroActions .primary:hover:after{transform:translateX(120%)}
+.heroActions button:active,.options button:active,.labGames button:active,.categories button:active{scale:.974}
+.categories button{isolation:isolate}
+.categories button:after{content:"";position:absolute;inset:0 5px;z-index:-1;border-radius:12px;background:radial-gradient(ellipse at 50% 20%,#8854ff24,transparent 75%);opacity:0;transform:scale(.86);transition:.3s}
+.categories button:hover:after{opacity:1;transform:none}
+.categories button:hover svg,.part:hover .badge{transform:translateY(-4px) scale(1.11)}
+.categories button:last-child:hover svg{transform:rotate(180deg);transition-duration:.7s}
+.labGames strong{display:block;position:relative;padding-bottom:7px;font-variant-numeric:tabular-nums}
+.labGames strong:before,.labGames strong:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;border-radius:4px;background:var(--line)}
+.labGames strong:after,.track div{transform-origin:left;background:linear-gradient(90deg,#7443ff,#caa3ff)}
+[dir=rtl] :is(.labGames strong:after,.track div){transform-origin:right}
+.labGames strong:after{transform:scaleX(var(--amount,1));animation:meterIn .54s cubic-bezier(.2,.75,.2,1)}
+.labGames button{transition:translate .25s,color .25s}
+.labGames button:hover{translate:0 -4px}
+.labGames .method,.lab .method{margin-top:24px}
+dialog[open]{animation:openDialog .26s cubic-bezier(.16,.82,.2,1)}
+dialog[open]::backdrop{animation:veil .24s ease}
+dialog .offerRow button>.badge{transition:color .2s,background .2s}
+.offerRow:hover .badge{background:var(--accent);color:white}
+.options .confirmed span{animation:confirm .28s ease-out}
+.options .confirmed svg path{stroke-dasharray:29;animation:tick .35s ease-out}
+.quiz .advanceMeter::-webkit-progress-value{animation:meterIn .45s ease-out;transform-origin:left}
+[dir=rtl] .quiz .advanceMeter::-webkit-progress-value{transform-origin:right}
+.result .gameDetails .track div,.metrics .track div{animation:meterIn .7s cubic-bezier(.12,.74,.21,1) backwards}
+.gameDetails .track:nth-of-type(4) div{animation-delay:.07s}
+.gameDetails .track:nth-of-type(6) div{animation-delay:.14s}
+.gameDetails .row bdi:last-child{font-weight:700;font-size:18px;animation:arrive .39s ease-out}
+.gameDetails .track{height:9px}
+.gameDetails .track div{height:100%}
+.gameDetails small{font-variant-numeric:tabular-nums}
+.options .selected{box-shadow:inset 0 0 0 1px var(--purple)}
+.part.changed{animation:mounted .65s ease-out}
+.analysis{padding-block:65px;overflow:hidden;position:relative}
+.analysis:before{content:"";position:absolute;pointer-events:none;inset:0;background:radial-gradient(ellipse at 50% 28%,#8045fc25,transparent 55%)}
+.assembling{width:90px;height:100px;filter:drop-shadow(0 9px 19px #7748ff57);margin-bottom:6px}
+.assembling svg{width:100%;height:100%;overflow:visible}
+.assembling path{animation:assemble 1.25s cubic-bezier(.2,.8,.27,1) backwards}
+.assembling path:nth-child(1){--arrival:translateY(-17px);animation-delay:.15s}
+.assembling path:nth-child(2){--arrival:translate(-14px,9px)}
+.assembling path:nth-child(3){--arrival:translate(14px,9px);animation-delay:.075s}
+.assembling path:nth-child(4){--arrival:translateY(-15px);animation-delay:.24s}
+.analysisLine{width:min(350px,85%);height:4px;border-radius:10px;background:var(--light);overflow:hidden;margin:10px 0}
+.analysisLine i{display:block;width:100%;height:100%;background:linear-gradient(110deg,#7042fd,#d1aeff);animation:buildProgress 1.96s linear;transform-origin:left}
+[dir=rtl] .analysisLine i{transform-origin:right}
+@keyframes arrive{from{opacity:.1;translate:0 14px}}
+@keyframes blade{to{transform:rotate(360deg)}}
+@keyframes sonar{0%{opacity:.85;transform:scale(.6)}65%,100%{opacity:0;transform:scale(2.15)}}
+@keyframes signal{to{stroke-dashoffset:-828}}
+@keyframes ignition{0%{opacity:.18}55%{opacity:1}75%{opacity:.92}100%{opacity:1}}
+@keyframes callout{from{opacity:0;translate:0 8px}}
+@keyframes openDialog{from{opacity:.25;translate:0 10px;scale:.985}}
+@keyframes veil{from{opacity:0}}
+@keyframes tick{from{stroke-dashoffset:29}}
+@keyframes confirm{0%{scale:.7}60%{scale:1.15}}
+@keyframes meterIn{from{transform:scaleX(var(--progressFrom,0))}}
+@keyframes mounted{0%{border-color:var(--purple);box-shadow:0 0 20px #7743ff38}}
+@keyframes assemble{from{transform:var(--arrival);opacity:0}}
+@keyframes buildProgress{from{transform:scaleX(0)}}
+.outOfView *,.outOfView *:after,.outOfView *:before{animation-play-state:paused!important}
+@media(max-width:820px){
+ .stage .lighting{justify-content:center;margin-top:14px}
+ .lighting>span{margin-inline-end:5px;font-size:12px}
+ .lighting button{width:28px;min-height:37px}
+ .stage{padding-bottom:18px}
+ .pin span{translate:none}
+ .labGames button:hover{translate:none}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after,::backdrop{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+.still *,.still *:before,.still *:after,.still dialog::backdrop,.still .quiz .advanceMeter::-webkit-progress-value{animation:none!important;transition:none!important}
+.still .glassLight{display:none}
+.still .pin span{translate:none}
+
+
+.changingTheme,.changingTheme :is(header,.panel,.part,.secondary,.resSwitch,.findAll,.options button,.deviceGrid button){transition:background-color .38s,color .32s,border-color .38s}
+.changingTheme #theme svg{animation:orbitSwitch .4s ease-out}
+@keyframes orbitSwitch{from{rotate:-80deg;scale:.65;opacity:.4}}
+.deviceGrid button .deviceArt>*{transition:translate .35s cubic-bezier(.2,.77,.24,1)}
+.deviceGrid button:hover .deviceArt>*{translate:0 -6px}
+.labGames strong:after{transform-origin:left}
+.favStats .hit{display:inline-block;animation:arrive .35s ease-out}
+@media(prefers-reduced-motion:reduce){.quiz .advanceMeter::-webkit-progress-value{animation:none!important}}

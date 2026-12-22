@@ -1,0 +1,7 @@
+.sites-*/
+.openai/
+*.pdf
+*.zip
+*.tar
+.env*
+node_modules/

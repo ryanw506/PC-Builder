@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 215" width="460" height="215">
+ <defs><radialGradient id="sky" r="72%"><stop stop-color="#3decff"/><stop offset=".65" stop-color="#0879fa"/><stop offset="1" stop-color="#3925ce"/></radialGradient></defs>
+ <path fill="url(#sky)" d="M0 0h460v215H0z"/>
+ <path fill="#fff" opacity=".14" d="M230 106 0 12V0h45Zm0 0L108 0h60Zm0 0L283 0h71Zm0 0L460 8v46Zm0 0L460 137v54Zm0 0L351 215h-73Zm0 0L172 215H87Zm0 0L0 171v-40Z"/>
+ <g transform="rotate(-4 230 107)" text-anchor="middle" font-family="Impact,Arial Black,sans-serif" font-weight="900" font-size="96">
+ <text x="230" y="150" fill="#1536a3" textLength="375" lengthAdjust="spacingAndGlyphs">FORTNITE</text>
+ <text x="230" y="142" fill="white" textLength="375" lengthAdjust="spacingAndGlyphs">FORTNITE</text>
+ </g>
+</svg>
